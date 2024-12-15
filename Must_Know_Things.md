@@ -81,3 +81,12 @@ When you add an object from another blender file using,
 * Then go to **Add->Collection Instance->Select the collection**.
 * These can't be edited mannually. Only edition in the main object will affect this instance. 
 * We can duplicate these instances by using **Shift+D** and use them to copy.
+
+
+## Placing objects in circular manner
+* Add an object. Go to **Edit** mode.
+* Place the origin point in the middle.
+* Go to spin from the left side panel.
+* Use it to place object in shape.
+* Make sure you do it in one go because you can't change it again.
+* You have to restart again for that.

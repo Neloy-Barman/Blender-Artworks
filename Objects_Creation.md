@@ -42,13 +42,39 @@ To Create **Water**,
 Particle systems work with 2 types of objects. These are: -
 * **Particle**: This is the **Shape** that will be created in **Huge Numbers**.
 * **Emitter**: **Geometry** from which we can create these particles in various numbers and various directions. 
-How to create: - 
-* Create a **Shape** that you want to put as a **Particle**.
-* Create an **Emitter Shape** within which you want to put the **Particles**.  
-* Selecting the **Emitter**, go to **Particle Properties**. 
-* In **Emission**, set the **Frame Start** and **End** to **0**.
-* Go to **Render**, select **Object** and in object, select the **Instance Object** for the particular object.
-* **Tweak** other properties such as **Rotation**, **Scale** to get better results.
+* To create basic particles, 
+    * Create a **Shape** that you want to put as a **Particle**.
+    * Create an **Emitter Shape** within which you want to put the **Particles**.  
+    * Selecting the **Emitter**, go to **Particle Properties**. 
+    * In **Emission**, set the **Frame Start** and **End** to **0**.
+    * Go to **Render**, select **Object** and in object, select the **Instance Object** for the particular object.
+    * **Tweak** other properties such as **Rotation**, **Scale** to get better results.
+* Advanced details of particles creation: - 
+    * Select the object which you want as the middle of the particles.
+    * Go to **Particles** from **Properties** window in the right.
+    * Click on **+** from right. This will add particle settings. Now rename it as required both in the **Active Particle System** and the **Particle Settings name**.
+    * In **Emission**,
+        * Set the number of particles in **Number** attribute.
+        * Change the **Seed** value for random distribution of the particles.
+        * Change **Frame Start** and **End** for the particles frame time.
+        * Set the **Lifetime** for the screentime of the particles. It means for how much time you want the particles to be present.
+        * Set the **Lifestyle Randomness** for randomly setting the particles lifetime rather than all at once.
+    * Go to **Render**,
+        * If you want to set the particle as a particular object, then set **Render As** to **Object**.
+            * Change **Scale Randomness** for different sized particles.
+            * Change **Scale** value for scaling the **Particles**.   
+            * Disable **Show Emitter** to not to display the emitter object.
+        * In the **Object**,
+            * Select the prefered object in the **Instance Object**.
+            * Enable the attributes such as **Object Scale**, **Object Rotation** and others you want same as the emitter object.
+            
+    * To change the speed of the animation, go to **Physics**->**Integration**.
+        * Change the **Timestep** value to required. It will change the speed.
+    * If you want to change the **Physics** of the particles, then go to **Field Weights**.
+        * Change the attributes for behaviours of the particles.
+        * Suppose you want to change the falling behaviour of the particle, then decrease or increase the **Gravity** value.
+    * Go to **Viewport Display**, 
+        * Disable **Show Emitter** to hide the emitter object from viewport.
 
 
 ## Pipes
