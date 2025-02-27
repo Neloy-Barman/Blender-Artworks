@@ -57,3 +57,11 @@ Bloom is a post-production effect where it just takes the lighting information o
     * Change the effect to **Fog Glow**. 
     * Tweak the **Threshold** to get proper effect. Lower the value more the effect and vice-versa.
 * Now go to **Rendering**. Swich from **Render Result** to **Viewer Node**. Save the image then. 
+
+
+## Bloom Properties
+* Enable **Bloom** from **Render Properties**. 
+* If you want to change the blooming more or less, then click on **Bloom**.
+* Change the value of **Intensity** to get better blooming values.
+* Change the value of **Radius** to increase or decrease the size of the blooming objects.
+* Change the **Color** to get better color of the effect. 

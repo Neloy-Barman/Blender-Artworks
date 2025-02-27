@@ -67,7 +67,6 @@ Particle systems work with 2 types of objects. These are: -
         * In the **Object**,
             * Select the prefered object in the **Instance Object**.
             * Enable the attributes such as **Object Scale**, **Object Rotation** and others you want same as the emitter object.
-            
     * To change the speed of the animation, go to **Physics**->**Integration**.
         * Change the **Timestep** value to required. It will change the speed.
     * If you want to change the **Physics** of the particles, then go to **Field Weights**.
@@ -75,6 +74,8 @@ Particle systems work with 2 types of objects. These are: -
         * Suppose you want to change the falling behaviour of the particle, then decrease or increase the **Gravity** value.
     * Go to **Viewport Display**, 
         * Disable **Show Emitter** to hide the emitter object from viewport.
+    * We can add keyframes to **Show Emitter** to display or remove the object from animated rendering. After doing this, it may not show proper working in the viewport, but if you check with rendering then, you can see its working fine.
+    
 
 
 ## Pipes
