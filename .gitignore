@@ -6,3 +6,8 @@
 *.blend[0-9]*
 
 # End of https://www.toptal.com/developers/gitignore/api/blender
+
+# Blender project files can easily exceed GitHub's 100 MB file limit.
+# Models are kept outside this repository. Use `git add -f <file>` to track
+# a specific small .blend file, or Git LFS for large binaries.
+*.blend
